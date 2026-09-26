@@ -1,0 +1,19 @@
+name: Question
+description: How do I…? Something the documentation does not answer.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [documentation](https://skaidb.org/docs/) and [How do I…?](https://skaidb.org/docs/howdoi.html)
+        may already have it. If they do not, that is worth knowing too.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: skaidb / driver version (if relevant)

@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in skaidb, a driver or the docs does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Security problems: do not file here** — use a
+        [private vulnerability report](https://github.com/porcupin26/skaidb-public/security/advisories/new).
+        Never paste passwords, tokens, keys or private data.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Server (SQL, storage, indexes)
+        - Server (clustering, replication, resharding)
+        - Server (full-text search)
+        - Server (vectors)
+        - Server (time series / PromQL)
+        - Server (streams, procedures, jobs, triggers)
+        - Server (authentication, TLS, RBAC)
+        - MQTT broker
+        - BI node
+        - Web UI
+        - Advisor / MCP
+        - skaidbsh (CLI)
+        - Driver — Python
+        - Driver — Node.js
+        - Driver — Go
+        - Driver — Java / JDBC
+        - Driver — .NET / ADO.NET
+        - Driver — Rust
+        - Driver — Ruby
+        - Driver — PHP
+        - Driver — C / C++
+        - Packaging / install / Docker
+        - Documentation / website
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: server_version
+    attributes:
+      label: skaidb version
+      description: Output of `skaidb --version` on the server.
+      placeholder: skaidb 0.308.0 (…)
+    validations:
+      required: true
+  - type: input
+    id: driver_version
+    attributes:
+      label: Driver and version (if a driver is involved)
+      placeholder: skaidb-python 1.1.0 on Python 3.12
+  - type: textarea
+    id: deployment
+    attributes:
+      label: Deployment
+      description: Standalone or cluster (members, replication factor), witness / BI node, Docker or packages, OS and architecture.
+      placeholder: 3-member cluster, RF=3, Debian 13 x86_64, apt packages, client TLS required
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest SQL or driver code that shows the problem.
+      render: sql
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include the exact error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Server log lines around the failure (and the slow log for performance problems). Redact anything private.
+      render: shell

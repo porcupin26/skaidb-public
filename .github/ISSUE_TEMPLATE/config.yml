@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/porcupin26/skaidb-public/security/advisories/new
+    about: Please do not report security problems in public issues.
+  - name: Documentation
+    url: https://skaidb.org/docs/
+    about: Install, SQL reference, clustering, search, vectors, time series, MQTT, BI and more.
+  - name: Drivers
+    url: https://skaidb.org/drivers/
+    about: Every official driver, with its own docs and repository.
+  - name: Contact
+    url: https://skaidb.org/contact
+    about: Anything that does not fit an issue.

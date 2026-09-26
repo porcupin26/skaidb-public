@@ -1,0 +1,39 @@
+name: Feature request
+description: Something skaidb or a driver should do and does not.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Server
+        - MQTT broker
+        - BI node
+        - Web UI
+        - Advisor / MCP
+        - skaidbsh (CLI)
+        - A driver
+        - Packaging / install / Docker
+        - Documentation / website
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
+      description: The SQL, API or behaviour you have in mind. How another database does it is useful context.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds you use now
